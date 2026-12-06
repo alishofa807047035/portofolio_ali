@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Ali Muhammad Yusuf Shofa, S.Si., M.P. — Data Analyst & Sales Professional with 15+ years of experience in F&B, Pharmaceutical, Healthcare & Laboratory sectors." />
+  <meta name="theme-color" content="#059669" />
+  <title>Ali Muhammad Yusuf Shofa, S.Si., M.P. — Portfolio</title>
+
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="manifest.json" />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Sticky Solid Navbar + 1px Border -->
+  <header class="navbar" id="top">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark">AMYS</span>
+        <span class="brand-dot" aria-hidden="true"></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#profile" data-i18n="nav_profile">Profile</a>
+        <a href="#educations" data-i18n="nav_educations">Education</a>
+        <a href="#experiences" data-i18n="nav_experiences">Experience</a>
+        <a href="#skills-projects" data-i18n="nav_projects">Skills &amp; Projects</a>
+        <a href="#awards" data-i18n="nav_awards">Awards</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="nav-controls">
+        <button type="button" class="control-btn" id="langToggle" aria-label="Switch Language">
+          <span id="langLabel">ID</span>
+        </button>
+        <button type="button" class="control-btn" id="themeToggle" aria-label="Toggle Dark Mode">
+          <span id="themeIcon" aria-hidden="true">☾</span>
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open Menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. HERO (Split 2-Column) -->
+    <section class="section hero" id="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Mojokerto, Jawa Timur, Indonesia</span>
+          </p>
+          <h1 class="hero-title">Ali Muhammad Yusuf Shofa, S.Si., M.P.</h1>
+          <p class="hero-role" data-i18n="hero_role">
+            Data Analyst | Backed by 15+ Years of Commercial &amp; Sales Leadership
+          </p>
+          <p class="hero-tagline" data-i18n="hero_tagline">
+            Transforming 15+ years of B2B sales experience across F&amp;B, Pharmaceutical, Healthcare, and Laboratory sectors into data-driven commercial insights, BI dashboards, and strategic decision-making.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#skills-projects" class="btn btn-primary" data-i18n="cta_projects">View Projects</a>
+            <a href="#contact" class="btn btn-outline" data-i18n="cta_contact">Contact Me</a>
+            <a href="assets/CV Ali.pdf" download class="btn btn-ghost" data-i18n="cta_cv">Download CV</a>
+          </div>
+        </div>
+
+        <div class="hero-media">
+          <figure class="portrait-frame">
+            <img
+              src="assets/foto.JPEG"
+              alt="Portrait of Ali Muhammad Yusuf Shofa, S.Si., M.P."
+              loading="eager"
+              width="400"
+              height="500"
+            />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. PROFILE (About) -->
+    <section class="section" id="profile">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">01</span>
+          <h2 class="section-title" data-i18n="sec_profile">Profile</h2>
+        </div>
+
+        <div class="profile-layout">
+          <p class="profile-summary" data-i18n="profile_summary">
+            Data Analyst with over 15 years of experience in the Food &amp; Beverage (F&amp;B), Pharmaceutical, Healthcare, and both Government and Private Laboratory sectors. Holds a Master of Agriculture with a GPA of 3.89/4.00 and a proven track record in team leadership, market expansion, dealer channel management, and direct sales strategies within East Java.
+          </p>
+
+          <div class="metrics-grid">
+            <article class="card metric-card">
+              <p class="metric-value">15+</p>
+              <p class="metric-label" data-i18n="metric_1">Years Experience (F&amp;B, Pharma, Healthcare &amp; Lab)</p>
+            </article>
+            <article class="card metric-card">
+              <p class="metric-value">2x</p>
+              <p class="metric-label" data-i18n="metric_2">Consecutive Best Sales Supervisor (2021–2022)</p>
+            </article>
+            <article class="card metric-card">
+              <p class="metric-value">3.89 / 4.00</p>
+              <p class="metric-label" data-i18n="metric_3">Master's GPA (Universitas Jember)</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. EDUCATIONS -->
+    <section class="section" id="educations">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">02</span>
+          <h2 class="section-title" data-i18n="sec_educations">Education</h2>
+        </div>
+
+        <div class="grid-2">
+          <article class="card edu-card">
+            <div class="card-meta">
+              <span class="badge">2008 – 2010</span>
+              <span class="meta-accent">GPA: 3.89 / 4.00</span>
+            </div>
+            <h3 class="card-title" data-i18n="edu_1_degree">Master of Agriculture (S2)</h3>
+            <p class="card-subtitle">Universitas Jember</p>
+          </article>
+
+          <article class="card edu-card">
+            <div class="card-meta">
+              <span class="badge">2002 – 2007</span>
+              <span class="meta-accent">GPA: 3.63 / 4.00</span>
+            </div>
+            <h3 class="card-title" data-i18n="edu_2_degree">Bachelor of Chemistry (S1)</h3>
+            <p class="card-subtitle">Universitas Jember</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. EXPERIENCES -->
+    <section class="section" id="experiences">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">03</span>
+          <h2 class="section-title" data-i18n="sec_experiences">Experience</h2>
+        </div>
+
+        <div class="exp-list">
+          <article class="card exp-card">
+            <div class="exp-top">
+              <div>
+                <h3 class="card-title">Sales Specialist</h3>
+                <p class="card-subtitle">PT DKSH Market Expansion Services Indonesia &middot; East Java</p>
+              </div>
+              <span class="badge" data-i18n="exp_1_period">2024 – Present</span>
+            </div>
+            <ul class="exp-bullets">
+              <li data-i18n="exp_1_b1">Responsible for strengthening the strategic position and expanding the business network of DKSH MESI in East Java through Dealer Channels and Direct Sales.</li>
+              <li data-i18n="exp_1_b2">Manage strategic accounts across Pharmaceutical Industry, F&amp;B Industry, Universities, Government Labs, and External Labs.</li>
+              <li data-i18n="exp_1_b3">Identify new market opportunities and provide comprehensive laboratory solutions tailored to specific technical needs.</li>
+              <li data-i18n="exp_1_b4">Build and maintain long-term partnerships with clients to ensure business sustainability and market share growth.</li>
+            </ul>
+          </article>
+
+          <article class="card exp-card">
+            <div class="exp-top">
+              <div>
+                <h3 class="card-title">Marketing &amp; Sales Supervisor</h3>
+                <p class="card-subtitle">PT Enseval Medika Prima &middot; Indonesia</p>
+              </div>
+              <span class="badge">2012 – 2024</span>
+            </div>
+            <ul class="exp-bullets">
+              <li data-i18n="exp_2_b1">Awarded Best Marketing &amp; Sales Supervisor for the Bioscience division in 2021 and 2022.</li>
+              <li data-i18n="exp_2_b2">Led and mentored a sales team to achieve annual revenue targets in hospital, private laboratory, and government institution segments.</li>
+              <li data-i18n="exp_2_b3">Developed integrated marketing strategies for Bioscience products to ensure effective market penetration and sustainable account growth.</li>
+            </ul>
+          </article>
+
+          <article class="card exp-card">
+            <div class="exp-top">
+              <div>
+                <h3 class="card-title">Product Specialist &amp; Business Executive</h3>
+                <p class="card-subtitle">PT Dipa Puspa Labsains &middot; Indonesia</p>
+              </div>
+              <span class="badge">2011 – 2012</span>
+            </div>
+            <ul class="exp-bullets">
+              <li data-i18n="exp_3_b1">Acted as a technical product expert for laboratory and research instruments for government and private clients.</li>
+              <li data-i18n="exp_3_b2">Formulated product management strategies to expand market reach in the laboratory and pharmaceutical segments.</li>
+              <li data-i18n="exp_3_b3">Provided technical education and product demonstrations to healthcare and science professionals.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. SKILLS & PROJECTS -->
+    <section class="section" id="skills-projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">04</span>
+          <h2 class="section-title" data-i18n="sec_skills_projects">Skills &amp; Projects</h2>
+        </div>
+
+        <!-- Skills -->
+        <h3 class="subsection-title" data-i18n="sub_skills">Core Competencies</h3>
+        <div class="grid-3 skills-grid">
+          <article class="card skill-card">
+            <h4 class="card-title">Data Analyst</h4>
+            <ul class="tag-list">
+              <li>Excel</li>
+              <li>SQL</li>
+              <li>Python</li>
+              <li>Power BI</li>
+              <li>Data Studio</li>
+              <li>Tableau</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <h4 class="card-title" data-i18n="skill_sales">Sales Strategy &amp; Market Expansion</h4>
+            <ul class="tag-list">
+              <li>Dealer Channel Management</li>
+              <li>Direct Sales</li>
+              <li>Market Positioning</li>
+            </ul>
+          </article>
+
+          <article class="card skill-card">
+            <h4 class="card-title" data-i18n="skill_kam">Key Account Management</h4>
+            <ul class="tag-list">
+              <li>F&amp;B</li>
+              <li>Pharmaceutical</li>
+              <li>Healthcare</li>
+              <li>University</li>
+              <li>Government Lab Accounts</li>
+            </ul>
+          </article>
+        </div>
+
+        <!-- Projects -->
+        <div class="projects-head">
+          <h3 class="subsection-title" data-i18n="sub_projects">Featured Analytics Projects</h3>
+          <div class="filter-bar" role="group" aria-label="Filter projects by tool">
+            <button type="button" class="filter-btn active" data-filter="all" data-i18n="filter_all">All (7)</button>
+            <button type="button" class="filter-btn" data-filter="powerbi">Power BI</button>
+            <button type="button" class="filter-btn" data-filter="python">Python</button>
+            <button type="button" class="filter-btn" data-filter="looker">Looker Studio</button>
+            <button type="button" class="filter-btn" data-filter="tableau">Tableau</button>
+            <button type="button" class="filter-btn" data-filter="bigquery">BigQuery</button>
+          </div>
+        </div>
+
+        <div class="grid-3 projects-grid" id="projectsGrid">
+          <article class="card project-card" data-tags="powerbi">
+            <div class="project-body">
+              <span class="project-num">01</span>
+              <h4 class="card-title">Shopee Commercial Business Intelligence Dashboard</h4>
+              <p class="project-stack">Microsoft Power BI (DAX, Data Modeling)</p>
+            </div>
+            <a href="https://lnkd.in/p/gnk7dWUQ" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n="view_case">
+              View Project &rarr;
+            </a>
+          </article>
+
+          <article class="card project-card" data-tags="looker">
+            <div class="project-body">
+              <span class="project-num">02</span>
+              <h4 class="card-title">CRM Sales Pipeline &amp; SLA Performance Dashboard (Dealer Motor)</h4>
+              <p class="project-stack">Google Looker Studio</p>
+            </div>
+            <a href="https://lnkd.in/p/giXTbGa4" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n="view_case">
+              View Project &rarr;
+            </a>
+          </article>
+
+          <article class="card project-card" data-tags="python">
+            <div class="project-body">
+              <span class="project-num">03</span>
+              <h4 class="card-title">Customer Behaviour &amp; Territory Management with RFMP Segmentation</h4>
+              <p class="project-stack">Python (Pandas, NumPy, Scikit-Learn) at Google Colab</p>
+            </div>
+            <a href="https://lnkd.in/p/gFZn3H8k" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n="view_case">
+              View Project &rarr;
+            </a>
+          </article>
+
+          <article class="card project-card" data-tags="powerbi">
+            <div class="project-body">
+              <span class="project-num">04</span>
+              <h4 class="card-title">Sales &amp; Campaign Performance Dashboard — B2B Pharma &amp; Healthcare (Kalbe EMOS Ecosystem)</h4>
+              <p class="project-stack">Microsoft Power BI</p>
+            </div>
+            <a href="https://lnkd.in/p/gatUmndF" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n="view_case">
+              View Project &rarr;
+            </a>
+          </article>
+
+          <article class="card project-card" data-tags="tableau">
+            <div class="project-body">
+              <span class="project-num">05</span>
+              <h4 class="card-title">Supply Chain &amp; Profitability Analytics Dashboard</h4>
+              <p class="project-stack">Tableau Public</p>
+            </div>
+            <a href="https://lnkd.in/p/gMDXtwin" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n="view_case">
+              View Project &rarr;
+            </a>
+          </article>
+
+          <article class="card project-card" data-tags="powerbi">
+            <div class="project-body">
+              <span class="project-num">06</span>
+              <h4 class="card-title">Banking Customer Profiling &amp; Regional Balance Dashboard</h4>
+              <p class="project-stack">Microsoft Power BI</p>
+            </div>
+            <a href="https://lnkd.in/p/gH6ZF7DV" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n="view_case">
+              View Project &rarr;
+            </a>
+          </article>
+
+          <article class="card project-card" data-tags="bigquery powerbi">
+            <div class="project-body">
+              <span class="project-num">07</span>
+              <h4 class="card-title">Coffee Shop Sales &amp; Customer Behavior Analysis</h4>
+              <p class="project-stack">Google BigQuery (Cloud SQL) &amp; Microsoft Power BI</p>
+            </div>
+            <a href="https://lnkd.in/p/gWy5_QrR" target="_blank" rel="noopener noreferrer" class="project-link" data-i18n="view_case">
+              View Project &rarr;
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. AWARDS & CERTIFICATIONS -->
+    <section class="section" id="awards">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-index">05</span>
+          <h2 class="section-title" data-i18n="sec_awards">Awards &amp; Certifications</h2>
+        </div>
+
+        <div class="grid-2">
+          <article class="card award-card">
+            <div class="card-meta">
+              <span class="badge">2021, 2022</span>
+              <span class="meta-accent" data-i18n="tag_award">Award</span>
+            </div>
+            <h3 class="card-title">Best Sales Supervisor (Bioscience Division)</h3>
+            <p class="card-subtitle">PT Enseval Medika Prima</p>
+          </article>
+
+          <article class="card award-card">
+            <div class="card-meta">
+              <span class="badge">2026</span>
+              <span class="meta-accent" data-i18n="tag_cert">Certification</span>
+            </div>
+            <h3 class="card-title">Food Safety, Quality &amp; Regulatory Bootcamp</h3>
+            <p class="card-subtitle">IODA Academy</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. CONTACT & CTA -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="card contact-box">
+          <div class="contact-copy">
+            <span class="section-index">06</span>
+            <h2 class="contact-title" data-i18n="contact_heading">Let's Connect</h2>
+            <p class="contact-desc" data-i18n="contact_desc">
+              Open for strategic partnerships, commercial consultation, and professional opportunities.
+            </p>
+            <div class="contact-primary-actions">
+              <a href="mailto:ali_my_shofa@yahoo.com" class="btn btn-primary" data-i18n="btn_email">Send Email</a>
+              <a href="https://wa.me/6285230448696" target="_blank" rel="noopener noreferrer" class="btn btn-outline">WhatsApp</a>
+              <a href="assets/CV Ali.pdf" download class="btn btn-ghost" data-i18n="cta_cv">Download CV</a>
+            </div>
+          </div>
+
+          <div class="contact-links">
+            <a href="mailto:ali_my_shofa@yahoo.com" class="contact-item">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">ali_my_shofa@yahoo.com</span>
+            </a>
+            <a href="https://wa.me/6285230448696" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <span class="contact-label">WhatsApp</span>
+              <span class="contact-value">+62 852-3044-8696</span>
+            </a>
+            <a href="https://www.linkedin.com/in/alimyusufshofa/" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <span class="contact-label">LinkedIn</span>
+              <span class="contact-value">linkedin.com/in/alimyusufshofa</span>
+            </a>
+            <a href="https://github.com/alishofa807047035" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <span class="contact-label">GitHub</span>
+              <span class="contact-value">github.com/alishofa807047035</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Ali Muhammad Yusuf Shofa, S.Si., M.P.</p>
+      <a href="#top" class="back-to-top" data-i18n="back_top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
